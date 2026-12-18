@@ -37,3 +37,4 @@ sacrebleu>=2.4
 # ---------- Document generation ----------
 python-docx>=1.1
 reportlab>=4.2
+av<19
